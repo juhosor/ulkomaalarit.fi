@@ -9,7 +9,8 @@ body { font-family: 'Segoe UI', Tahoma, Geneva, sans-serif; line-height: 1.6; co
 /* Header */
 .header { background: #ffffff; box-shadow: 0 2px 8px rgba(30, 64, 175, 0.08); position: sticky; top: 0; z-index: 100; border-bottom: 2px solid #1E40AF; }
 .header .container { display: flex; justify-content: space-between; align-items: center; padding: 0.8rem 20px; }
-.logo { color: #1E40AF; font-size: 1.9rem; font-weight: 900; letter-spacing: 0.5px; }
+.logo { display: flex; align-items: center; gap: 0.65rem; color: #1E40AF; font-size: 1.9rem; font-weight: 900; letter-spacing: 0.5px; }
+.logo img { width: 58px; height: 58px; object-fit: contain; }
 .nav { display: flex; gap: 2rem; }
 .nav a { text-decoration: none; color: #2c3e50; font-weight: 600; transition: all 0.3s; border-bottom: 3px solid transparent; padding-bottom: 0.3rem; }
 .nav a:hover { color: #1E40AF; border-bottom-color: #1E40AF; }
@@ -169,6 +170,7 @@ body.menu-open { overflow: hidden; }
     
     /* Typography */
     .logo { font-size: 1.4rem; }
+    .logo img { width: 42px; height: 42px; }
     .hero h2 { font-size: 2rem; line-height: 1.3; }
     .hero p { font-size: 1.2rem; }
     
